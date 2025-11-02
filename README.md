@@ -1,3 +1,56 @@
+# SecureBudget Frontend
+
+React app for budget tracking with security features.
+
+## Quick Start
+
+bash
+cd frontend
+npm install
+npm run dev
+
+
+Runs on http://localhost:5173
+
+## Features
+
+- ✅ User registration & login
+- ✅ Add income/expense transactions  
+- ✅ View transaction history
+- ✅ Security testing panel
+- ✅ Responsive design
+
+## Connect to Backend
+
+Make sure your backend is running on http://localhost:5000
+
+The frontend automatically connects to:
+- http://localhost:5000/api (development)
+- Your deployed backend URL (production)
+
+## Security Testing
+
+Use the Security Testing tab to:
+- Test SQL injection attacks
+- Try XSS payloads
+- Check input validation
+- Verify authentication
+
+## Build & Deploy
+
+bash
+npm run build
+
+
+Deploy the dist folder to Vercel, Netlify, or any static host.
+
+## Tech Stack
+
+- React 18
+- Vite
+- Tailwind CSS
+- Axios for API calls
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
